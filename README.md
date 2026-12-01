@@ -36,7 +36,7 @@ I build mobile/backend apps and embedded systems, and I like working close to th
 
 | Project | What it is | Stack |
 |---|---|---|
-| [HerdSense](https://github.com/yogeshpd42/Herdsense) | TinyML livestock monitoring system | ![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
+| [HerdSense](https://github.com/arunbhatt1/Herdsense) | TinyML livestock monitoring system | ![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
 | [MedAdhere](https://github.com/arunbhatt1/Medication-Adherence-App) | Cloud-based medication adherence app | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 | [Password Strength Analyzer](https://github.com/arunbhatt1/password-strength-analyzer) | Scores password strength and explains what makes it weak | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) |
 | [Image Metadata Viewer](https://github.com/arunbhatt1/image-metadata-viewer) | Offline desktop tool for image EXIF, color data and batch stats | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) |
